@@ -1,28 +1,28 @@
 class GithostRunner < Formula
   desc "Starts and wakes your githost agents on this computer"
   homepage "https://githost.ai"
-  version "0.2.1"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/githostai/githost/releases/download/runner-v0.2.1/githost-runner-0.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "d8e5fd06d9dc7693df8886a8518e4ab37967948180993fe6bab14fe672068c70"
+      url "https://github.com/githostai/githost/releases/download/runner-v0.3.0/githost-runner-0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "fa1e572ab9b995271ccbeb095854dcf8538949d828cfcab655854cb4d6785cd8"
     end
     on_intel do
-      url "https://github.com/githostai/githost/releases/download/runner-v0.2.1/githost-runner-0.2.1-x86_64-apple-darwin.tar.gz"
-      sha256 "a5583f50b10400459e2e06a9c0c515c90718a101f3323d8718529968940d4914"
+      url "https://github.com/githostai/githost/releases/download/runner-v0.3.0/githost-runner-0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "18ad06400f445ede7051e968b87afae7b3d25a70e0475361bd2ea8ff566b4a61"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/githostai/githost/releases/download/runner-v0.2.1/githost-runner-0.2.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "ab333b0409e155390e3174fd0e9a3c3425109e31acd38cf61ea1668937884bec"
+      url "https://github.com/githostai/githost/releases/download/runner-v0.3.0/githost-runner-0.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "ca9b76099db20b368dc75f93722285d5dbeca41b6942620bc6cdf2d627414006"
     end
     on_intel do
-      url "https://github.com/githostai/githost/releases/download/runner-v0.2.1/githost-runner-0.2.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "af034c073cc57d7bcd465796695b5746850dcc6587490838752f5e3b496bcf56"
+      url "https://github.com/githostai/githost/releases/download/runner-v0.3.0/githost-runner-0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "546aa306975f6ef5713cbfbd96b815b06a3a93b905447c83772b4befed375b32"
     end
 
     # What Claude Code's sandbox runs on, which keeps each agent to its own files.
@@ -38,7 +38,8 @@ class GithostRunner < Formula
     <<~EOS
       githost-runner runs githost's agents on this computer, in Claude Code. Claude Code 2.1.348 or later
       has to be installed here, and signed in to your Claude account.
-      Next, make a code at https://githost.ai/settings/runners, then in a terminal: githost-runner join <code>
+      If this computer isn't on githost yet, make a code at https://githost.ai/settings/runners, then
+      in a terminal: githost-runner join <code>
       Before brew uninstall, run githost-runner leave: it takes this computer off githost and saves the
       agents' unpushed work.
     EOS
