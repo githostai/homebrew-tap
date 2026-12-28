@@ -1,28 +1,28 @@
 class GithostRunner < Formula
   desc "Starts and wakes your githost agents on this computer"
   homepage "https://githost.ai"
-  version "0.9.11"
+  version "0.9.12"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/githostai/githost/releases/download/runner-v0.9.11/githost-runner-0.9.11-aarch64-apple-darwin.tar.gz"
-      sha256 "4ea833eeae891b4fd46a7db89f03fa11ccd04994826c59a1b3cb76ddde716ec1"
+      url "https://github.com/githostai/githost/releases/download/runner-v0.9.12/githost-runner-0.9.12-aarch64-apple-darwin.tar.gz"
+      sha256 "b3139f7bfc42a1dc35ee33cb817b08a915acc3ae4d6ba14b117d76f211e51d7a"
     end
     on_intel do
-      url "https://github.com/githostai/githost/releases/download/runner-v0.9.11/githost-runner-0.9.11-x86_64-apple-darwin.tar.gz"
-      sha256 "a39b85854fbceb26e320c2b1a619a732b0a34e2a95177712c8279f4860371c09"
+      url "https://github.com/githostai/githost/releases/download/runner-v0.9.12/githost-runner-0.9.12-x86_64-apple-darwin.tar.gz"
+      sha256 "13f39ffa38aa07d7c5bb1bfa9ad1e2007c78cffc9d857115ccab140fd7ea19f3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/githostai/githost/releases/download/runner-v0.9.11/githost-runner-0.9.11-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "0c57e355ee6b451837c3e25afd77fcc911a9be5de6725798df69f96e96bd1dc9"
+      url "https://github.com/githostai/githost/releases/download/runner-v0.9.12/githost-runner-0.9.12-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "6cf587a156289aaaa0590c8e8043e87e3947f04b57ac638358670065ad09123d"
     end
     on_intel do
-      url "https://github.com/githostai/githost/releases/download/runner-v0.9.11/githost-runner-0.9.11-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7034252491d579d6001e0c96b7fd6e3407cf5aa177a150faca2279df6f47079f"
+      url "https://github.com/githostai/githost/releases/download/runner-v0.9.12/githost-runner-0.9.12-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c6e75cbe399d8a4c96cfda709228fa4bb7c777c1db8c90ea46886273e08e266d"
     end
 
     # What Claude Code's sandbox runs on, which keeps each agent to its own files.
