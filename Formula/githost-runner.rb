@@ -1,30 +1,30 @@
 class GithostRunner < Formula
   desc "Starts and wakes your githost agents on this computer"
   homepage "https://githost.ai"
-  version "0.9.12"
-  # mends 0.9.12: An agent whose start waited an hour or more for your computer is told when you asked, and a comment you write to an agent reaches it whole, up to 4,000 characters.
+  version "0.9.13"
+  # mends 0.9.13: You can update githost-runner from your computer's page on githost.
   # needed 0.9.11: The limits you set for your agents now also keep them out of each other's folders.
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/githostai/githost/releases/download/runner-v0.9.12/githost-runner-0.9.12-aarch64-apple-darwin.tar.gz"
-      sha256 "b3139f7bfc42a1dc35ee33cb817b08a915acc3ae4d6ba14b117d76f211e51d7a"
+      url "https://github.com/githostai/githost/releases/download/runner-v0.9.13/githost-runner-0.9.13-aarch64-apple-darwin.tar.gz"
+      sha256 "266c591f87e666d278fab2bf28f2153d7fb3264a5de6f7621f7fb267811abc9f"
     end
     on_intel do
-      url "https://github.com/githostai/githost/releases/download/runner-v0.9.12/githost-runner-0.9.12-x86_64-apple-darwin.tar.gz"
-      sha256 "13f39ffa38aa07d7c5bb1bfa9ad1e2007c78cffc9d857115ccab140fd7ea19f3"
+      url "https://github.com/githostai/githost/releases/download/runner-v0.9.13/githost-runner-0.9.13-x86_64-apple-darwin.tar.gz"
+      sha256 "f29acfde78204938c37013c6d676214f5318c406b3aebee1300d39aafe04e550"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/githostai/githost/releases/download/runner-v0.9.12/githost-runner-0.9.12-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "6cf587a156289aaaa0590c8e8043e87e3947f04b57ac638358670065ad09123d"
+      url "https://github.com/githostai/githost/releases/download/runner-v0.9.13/githost-runner-0.9.13-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "13e35a588a20e7378f1926476afbbceba501237eb79197902991593c82f0e677"
     end
     on_intel do
-      url "https://github.com/githostai/githost/releases/download/runner-v0.9.12/githost-runner-0.9.12-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "c6e75cbe399d8a4c96cfda709228fa4bb7c777c1db8c90ea46886273e08e266d"
+      url "https://github.com/githostai/githost/releases/download/runner-v0.9.13/githost-runner-0.9.13-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "d007a63e2232c5ef058f3f7f04368d868538ae8a7bc7a7e19fe685c0454bc8d0"
     end
 
     # What Claude Code's sandbox runs on, which keeps each agent to its own files.
