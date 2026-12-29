@@ -2,6 +2,8 @@ class GithostRunner < Formula
   desc "Starts and wakes your githost agents on this computer"
   homepage "https://githost.ai"
   version "0.9.12"
+  # mends 0.9.12: An agent whose start waited an hour or more for your computer is told when you asked, and a comment you write to an agent reaches it whole, up to 4,000 characters.
+  # needed 0.9.11: Limits you've set for your agents now also keep them out of each other's folders, and Claude Code's own tools no longer open githost-runner's keys.
   license "MIT"
 
   on_macos do
