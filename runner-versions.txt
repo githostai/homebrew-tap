@@ -1,0 +1,21 @@
+RmkmobjIKBXfGwxpcNFhNEc2fWXIIhBjUct8FtcflP1Z1cdO3k371xU9z9Wh78mj+JWd7vXTGgN0ZqtAoJM7DA==
+githost-runner versions a computer may update to by itself, 1
+{
+  "number": 3,
+  "versions": [
+    {
+      "version": "0.9.14",
+      "commit": "8c7dec586708634bd4a9d1dc89e26c90bdab4f23",
+      "formula": "14fb3092dc4084cd2469248ce5189a648010bdb70651d57995f0f8621e7f6474",
+      "files": {
+        "githost-runner-0.9.14-aarch64-apple-darwin.tar.gz": "76cd90e2cf7fcf1e457e0f656c160dec696873e98481b101924893510021c121",
+        "githost-runner-0.9.14-x86_64-apple-darwin.tar.gz": "00260b7c0f34d5d4df3615dbdfc48d6e319ca9443be316448fbf63437680ed27",
+        "githost-runner-0.9.14-aarch64-unknown-linux-musl.tar.gz": "67ca7b1181a5e7806a1258e24dbb4cff3b02f5408ad0aec49343e12d9f3e0948",
+        "githost-runner-0.9.14-x86_64-unknown-linux-musl.tar.gz": "8c2e789b82c7f42b467686ed4127fab9044792085a92bd07116945514530879b",
+        "githost-runner-0.9.14-aarch64-pc-windows-msvc.zip": "30071ab390aef2b2cc94d0ba4db5cdd662e67eeaee6f64bffa1001207f6bc436",
+        "githost-runner-0.9.14-x86_64-pc-windows-msvc.zip": "e598f000eb9e22893be229c41f3e8429a7221275b347728f2fbc572f67865142"
+      },
+      "taken_back": false
+    }
+  ]
+}
